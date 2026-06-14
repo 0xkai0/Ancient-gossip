@@ -1,0 +1,43 @@
+body{
+    display: flex;
+    direction: rtl;
+    flex-direction: column;
+    align-items: center;
+    background-color: #0D131A;
+    background-image: url('assets/background.jpg');
+  
+}
+#Goss-cont{
+    height: 450px;
+    width: 550px;
+    background-color: #1A2332;
+    display: block;
+    margin-bottom: 30px;
+    border-radius: 20px;
+}
+
+#Goss-cont {
+    white-space: pre-line; 
+}
+
+button{
+    background-color: #D4AF37;
+    font-family: "Lalezar", sans-serif;
+    border-radius: 10px;
+    height: 60px;
+    width: 150px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-weight: bold;
+}
+
+button:hover{
+    filter: brightness(70%);
+}
+h1{
+    font-family: "Lalezar", sans-serif;
+    color: #D4AF37;
+    font-size: 100px;
+    margin-bottom: 10px;
+    margin-top: 10px;
+}
